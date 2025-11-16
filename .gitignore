@@ -1,0 +1,59 @@
+# Typst build artifacts
+bin/
+*.pdf
+
+# Typst cache
+.typst-cache/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# OS files
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Python (if using Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+venv/
+env/
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# LaTeX auxiliary files (in case of conversion)
+*.aux
+*.lof
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+*.dvi
+*.xdv
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
