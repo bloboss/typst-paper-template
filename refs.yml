@@ -1,0 +1,48 @@
+# References in Hayagriva format
+# See: https://github.com/typst/hayagriva
+
+example-article:
+  type: article
+  title: An Example Article Title
+  author:
+    - Smith, John
+    - Doe, Jane
+  date: 2023
+  serial-number:
+    doi: 10.1234/example.doi
+  parent:
+    type: periodical
+    title: Journal of Example Research
+    volume: 42
+    issue: 3
+    page-range: 123-145
+
+example-book:
+  type: book
+  title: Example Book on Research Methods
+  author:
+    - Johnson, Alice
+  date: 2022
+  publisher: Academic Press
+  location: New York
+
+example-web:
+  type: web
+  title: Example Online Resource
+  author:
+    - Organization, Example
+  url: https://example.com/resource
+  date: 2024-01-15
+
+example-conference:
+  type: conference
+  title: Novel Approaches in Example Research
+  author:
+    - Brown, Robert
+    - White, Sarah
+  date: 2023-06
+  parent:
+    type: proceedings
+    title: Proceedings of the International Conference on Examples
+    location: London, UK
+    page-range: 45-52
